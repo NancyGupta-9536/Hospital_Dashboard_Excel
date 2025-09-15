@@ -13,9 +13,13 @@ This project gave me hands-on experience in analyzing hospital data and creating
 <img width="1920" height="1080" alt="Screenshot (24)" src="https://github.com/user-attachments/assets/72336436-1cf1-408e-9d13-a28782b33a40" />
 
 ✅ **Patient Admission Status** – admitted vs. not admitted
+
 ✅ **Age Distribution** – grouped by different age ranges
+
 ✅ **Timeliness** – % of patients attended within 30 minutes
+
 ✅ **Gender Analysis** – male vs. female distribution
+
 ✅ **Department Referrals** – departments with the highest patient referrals
 
 💡 **Key Learning**
